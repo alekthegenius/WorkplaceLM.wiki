@@ -5,7 +5,7 @@
 - Code Breakdown
 - Create Plugins
 
-## Roadmap:
+## Roadmap
 
  - [x] Make Home Page and Workspace Cards
  - [ ] Make Workspace Editor
